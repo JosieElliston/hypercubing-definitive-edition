@@ -126,7 +126,7 @@ changes listed above.
 | Hyperspeedcube | Andrew Farkas (HactarCE) | [github.com/HactarCE/Hyperspeedcube](https://github.com/HactarCE/Hyperspeedcube) |
 | Magic Cube 4D | Melinda Green, Don Hatch, Jay Berkenbilt, Roice Nelson | [superliminal.com/cube](https://superliminal.com/cube) |
 | MagicTile | Roice Nelson | [github.com/roice3/MagicTile](https://github.com/roice3/MagicTile) |
-| pCubes | Boris Mouradov | twistypuzzles.com forum, topic 27054 |
+| pCubes | Boris Mouradov | [twistypuzzles.com/forum/viewtopic.php?t=27054](https://twistypuzzles.com/forum/viewtopic.php?t=27054) |
 | MC7D-KB | Andrey Astrelin (Magic Cube 7D); keybinds fork by Aegyo | [github.com/Aegyo/mc7d-kb](https://github.com/Aegyo/mc7d-kb) |
 | Magic Puzzle Ultimate | Andrey Astrelin | [superliminal.com/andrey/mpu](https://superliminal.com/andrey/mpu) |
 | Magic Simplex 5D | Andrey Astrelin | [superliminal.com/andrey/ms5d](https://superliminal.com/andrey/ms5d) |
